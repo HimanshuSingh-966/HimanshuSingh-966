@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="About">
+  <rect width="1200" height="300" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <rect x="20" y="20" width="1160" height="260" rx="8" fill="#161B22" stroke="#30363D"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21">
+    <text x="48" y="68" fill="#58A6FF">$ git log --about me</text>
+    <text x="48" y="112" fill="#8B949E">commit</text><text x="125" y="112" fill="#C9D1D9">Himanshu Singh</text>
+    <text x="48" y="148" fill="#8B949E">Author:</text><text x="125" y="148" fill="#C9D1D9">B.Tech CSE · 2027 · SGT University</text>
+    <text x="48" y="184" fill="#8B949E">Focus:</text><text x="125" y="184" fill="#C9D1D9">Applied AI/ML · Data Analytics · Full-stack</text>
+    <text x="48" y="220" fill="#8B949E">Message:</text><text x="125" y="220" fill="#C9D1D9">Turn complex data into practical decisions.</text>
+  </g>
+</svg>

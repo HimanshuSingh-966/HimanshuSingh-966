@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="Himanshu Singh">
+  <rect width="1200" height="290" fill="#0D1117"/>
+  <g fill="#58A6FF" opacity=".14">
+    <rect x="30" y="30" width="18" height="18"/><rect x="55" y="30" width="18" height="18"/>
+    <rect x="1120" y="235" width="18" height="18"/><rect x="1145" y="235" width="18" height="18"/>
+  </g>
+  <g fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="600" y="118" text-anchor="middle" font-size="58" font-weight="700">HIMANSHU SINGH</text>
+  </g>
+  <g fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">
+    <text x="600" y="168" font-size="22">DEVELOPER · AI/ML · DATA ANALYTICS</text>
+  </g>
+  <g fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">
+    <text x="600" y="215" font-size="16">&lt; building useful systems with data &amp; software /&gt;</text>
+  </g>
+</svg>

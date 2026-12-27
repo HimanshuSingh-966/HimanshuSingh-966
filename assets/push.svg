@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="git push origin main">
+  <rect width="1200" height="130" fill="#0D1117"/>
+  <g fill="#58A6FF" opacity=".16"><rect x="25" y="25" width="16" height="16"/><rect x="48" y="25" width="16" height="16"/><rect x="1136" y="89" width="16" height="16"/><rect x="1159" y="89" width="16" height="16"/></g>
+  <text x="600" y="78" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="36" font-weight="700">$ git push origin main</text>
+</svg>

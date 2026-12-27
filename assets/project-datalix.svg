@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="190" viewBox="0 0 590 190" role="img" aria-label="DataLix AI">
+  <rect width="590" height="190" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <text x="30" y="52" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700">DataLix AI</text>
+  <text x="30" y="92" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">Natural-language data exploration</text>
+  <text x="30" y="118" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Python · FastAPI · LangGraph · React</text>
+  <text x="30" y="154" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">VIEW REPOSITORY →</text>
+</svg>

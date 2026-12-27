@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Languages and tools">
+  <rect width="1200" height="270" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <text x="600" y="58" text-anchor="middle" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">LANGUAGES &amp; TECHNOLOGY</text>
+  <g fill="#FFFFFF" stroke="#D0D7DE"><rect x="60" y="92" width="248" height="66" rx="8"/><rect x="328" y="92" width="248" height="66" rx="8"/><rect x="596" y="92" width="248" height="66" rx="8"/><rect x="864" y="92" width="276" height="66" rx="8"/><rect x="184" y="178" width="420" height="56" rx="8"/><rect x="624" y="178" width="392" height="56" rx="8"/></g>
+  <g fill="#24292F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" text-anchor="middle"><text x="184" y="132">PYTHON · SQL · JAVA</text><text x="452" y="132">PANDAS · NUMPY · ML</text><text x="720" y="132">PYTORCH · TABLEAU</text><text x="1002" y="132">REACT · FASTAPI · AWS</text><text x="394" y="213">POSTGRES · SQLITE · SUPABASE</text><text x="820" y="213">DOCKER · TYPESCRIPT · PLOTLY</text></g>
+</svg>

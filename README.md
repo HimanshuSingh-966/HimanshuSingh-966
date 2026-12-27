@@ -1,49 +1,56 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero.svg" width="100%" alt="Himanshu Singh" />
+  </picture>
+</p>
 
-# Himanshu Singh
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img src="./assets/about.svg" width="100%" alt="About Himanshu Singh" />
+  </picture>
+</p>
 
-### Developer · Applied AI/ML · Data Analytics
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack.svg" width="100%" alt="Languages and tools" />
+  </picture>
+</p>
 
-I build practical software that helps people explore data, understand complex information, and make better decisions. I am pursuing a **B.Tech in Computer Science (2027)** with a specialization in **Data Science, Machine Learning, and Deep Learning** at **SGT University**.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HimanshuSingh-966&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" width="49%" alt="GitHub stats" />
+  <img src="./langs.svg" width="49%" alt="Top languages" />
+</p>
 
-[LinkedIn](https://linkedin.com/in/himanshu-singh-35040128a) · [Email](mailto:himanshu.singh.2kfive@gmail.com) · [GitHub](https://github.com/HimanshuSingh-966)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HimanshuSingh-966&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="100%" alt="Contribution streak" />
+</p>
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+    <img src="./assets/projects.svg" width="100%" alt="Featured projects" />
+  </picture>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/HimanshuSingh-966/DataLix-AI"><img src="./assets/project-datalix.svg" width="49%" alt="DataLix AI" /></a>
+  <a href="https://github.com/HimanshuSingh-966/ARIS"><img src="./assets/project-aris.svg" width="49%" alt="ARIS" /></a>
+</p>
 
-## What I work on
+<p align="center">
+  <a href="https://github.com/HimanshuSingh-966/data-analytics-case-studies"><img src="./assets/project-analytics.svg" width="49%" alt="Data Analytics Case Studies" /></a>
+  <a href="https://github.com/HimanshuSingh-966/git-auto-pro"><img src="./assets/project-git-auto.svg" width="49%" alt="git-auto-pro" /></a>
+</p>
 
-- **Data analytics:** Python, pandas, SQL, SQLite, and Tableau for cleaning data, investigating questions, and communicating findings.
-- **AI applications:** LLM and retrieval-augmented generation (RAG) workflows for natural-language analytics and regulatory-document research.
-- **Full-stack development:** React, TypeScript, FastAPI, and Supabase to turn analytical ideas into usable applications.
+<p align="center">
+  <a href="https://github.com/HimanshuSingh-966"><img src="./assets/link-github.svg" width="24%" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/himanshu-singh-35040128a"><img src="./assets/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+  <a href="mailto:himanshu.singh.2kfive@gmail.com"><img src="./assets/link-email.svg" width="24%" alt="Email" /></a>
+</p>
 
-## Featured projects
-
-### [Data Analytics Case Studies](https://github.com/HimanshuSingh-966/data-analytics-case-studies)
-A collection of independent case studies, organized as Git submodules: US airline delays and cancellations, and hospital readmission risk. Each project documents its data, analysis, findings, and dashboard. **Stack:** Python, pandas, SQL, SQLite, Tableau.
-
-### [DataLix AI](https://github.com/HimanshuSingh-966/DataLix-AI)
-An AI-powered analytics application designed to help users explore data and get insights through natural-language conversations. **Stack:** Python, FastAPI, LangGraph, React, TypeScript, Plotly, Supabase.
-
-### [ARIS — Automated Regulatory Intelligence System](https://github.com/HimanshuSingh-966/ARIS)
-A full-stack RAG application for searching and citing regulatory guidance from the US FDA, Europe EMA, and India CDSCO. **Stack:** FastAPI, React, Supabase pgvector, Gemini, and Backblaze B2.
-
-## Tools and technologies
-
-**Languages:** Python · SQL · TypeScript · Java  
-**Data & ML:** pandas · NumPy · scikit-learn · PyTorch · Tableau · Plotly  
-**Web & APIs:** React · FastAPI · Flask  
-**Data stores & infrastructure:** SQLite · PostgreSQL · Supabase · Docker · AWS
-
-## GitHub snapshot
-
-As of **December 27, 2026**: **20 public repositories** · **690 contributions in the past year** · **6 followers**. These are point-in-time GitHub profile counts and change over time.
-
----
-
-<div align="center">
-
-*Building useful things with data, software, and AI.*
-
-</div>
+<p align="center">
+  <img src="./assets/push.svg" width="100%" alt="git push origin main" />
+</p>
