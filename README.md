@@ -1,56 +1,45 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero.svg" width="100%" alt="Himanshu Singh" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-hero-light.svg" /><img src="./assets/sq-hero.svg" width="100%" alt="HARI KARTHICK, drawn in red squares" /></picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-    <img src="./assets/about.svg" width="100%" alt="About Himanshu Singh" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-about-light.svg" /><img src="./assets/sq-about.svg" width="100%" alt="About HARI KARTHICK, as a git log" /></picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack.svg" width="100%" alt="Languages and tools" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-stack-light.svg" /><img src="./assets/sq-stack.svg" width="100%" alt="Languages and tools" /></picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HimanshuSingh-966&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" width="49%" alt="GitHub stats" />
-  <img src="./langs.svg" width="49%" alt="Top languages" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-stats-light.svg" /><img src="./assets/sq-stats.svg" width="100%" alt="Stats and languages" /></picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HimanshuSingh-966&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="100%" alt="Contribution streak" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-streak-light.svg" /><img src="./assets/sq-streak.svg" width="100%" alt="Contribution streak heatmap" /></picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
-    <img src="./assets/projects.svg" width="100%" alt="Featured projects" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-title-light.svg" /><img src="./assets/sq-title.svg" width="100%" alt="Projects" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HimanshuSingh-966/DataLix-AI"><img src="./assets/project-datalix.svg" width="49%" alt="DataLix AI" /></a>
-  <a href="https://github.com/HimanshuSingh-966/ARIS"><img src="./assets/project-aris.svg" width="49%" alt="ARIS" /></a>
+<a href="https://github.com/devilofrdx12/E-Commerse-Website"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-0-light.svg" /><img src="./assets/sq-repo-0.svg" width="49%" alt="E-Commerse-Website" /></picture></a>
+<a href="https://github.com/devilofrdx12/Kaori-AI"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-1-light.svg" /><img src="./assets/sq-repo-1.svg" width="49%" alt="Kaori-AI" /></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/devilofrdx12/LeetCode---Problem-solutions"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-2-light.svg" /><img src="./assets/sq-repo-2.svg" width="49%" alt="LeetCode---Problem-solutions" /></picture></a>
+<a href="https://github.com/devilofrdx12/Noise-Cancellation-Filter-Project"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-3-light.svg" /><img src="./assets/sq-repo-3.svg" width="49%" alt="Noise-Cancellation-Filter-Project" /></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/devilofrdx12/hari-karthick-g-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-4-light.svg" /><img src="./assets/sq-repo-4.svg" width="49%" alt="hari-karthick-g-portfolio" /></picture></a>
+<a href="https://github.com/devilofrdx12/Kaori-3D"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-5-light.svg" /><img src="./assets/sq-repo-5.svg" width="49%" alt="Kaori-3D" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HimanshuSingh-966/data-analytics-case-studies"><img src="./assets/project-analytics.svg" width="49%" alt="Data Analytics Case Studies" /></a>
-  <a href="https://github.com/HimanshuSingh-966/git-auto-pro"><img src="./assets/project-git-auto.svg" width="49%" alt="git-auto-pro" /></a>
+  <a href="https://github.com/devilofrdx12"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-link-github-light.svg" /><img src="./assets/sq-link-github.svg" width="24%" alt="GitHub" /></picture></a>
+  <a href="https://hari-karthick-g-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-link-website-light.svg" /><img src="./assets/sq-link-website.svg" width="24%" alt="Website" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HimanshuSingh-966"><img src="./assets/link-github.svg" width="24%" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/himanshu-singh-35040128a"><img src="./assets/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
-  <a href="mailto:himanshu.singh.2kfive@gmail.com"><img src="./assets/link-email.svg" width="24%" alt="Email" /></a>
-</p>
-
-<p align="center">
-  <img src="./assets/push.svg" width="100%" alt="git push origin main" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-push-light.svg" /><img src="./assets/sq-push.svg" width="100%" alt="git push origin main" /></picture>
 </p>
