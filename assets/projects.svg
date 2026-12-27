@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Featured projects">
-  <rect width="1200" height="140" fill="#0D1117"/>
-  <g fill="#58A6FF" opacity=".18"><rect x="25" y="25" width="16" height="16"/><rect x="48" y="25" width="16" height="16"/><rect x="1136" y="99" width="16" height="16"/><rect x="1159" y="99" width="16" height="16"/></g>
-  <text x="600" y="78" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700">FEATURED PROJECTS</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="62" viewBox="0 0 840 62" role="img"><style>text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}</style><rect x=".5" y=".5" width="839" height="61" rx="16" fill="#0B0505" stroke="#271313"/><text x="30" y="39" fill="#FF2A2A" font-size="19" font-weight="800">projects</text><text x="130" y="39" fill="#9A8E8E" font-size="14">featured repositories</text></svg>
