@@ -24,15 +24,15 @@
 
 <p align="center">
 <a href="https://github.com/HimanshuSingh-966/DataLix-AI"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-0-light.svg" /><img src="./assets/sq-repo-0.svg" width="49%" alt="DataLix-AI" /></picture></a>
-<a href="https://github.com/HimanshuSingh-966/ARIS"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-1-light.svg" /><img src="./assets/sq-repo-1.svg" width="49%" alt="ARIS" /></picture></a>
+<a href="https://github.com/HimanshuSingh-966/Airlines_Delay_CaseStudy"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-1-light.svg" /><img src="./assets/sq-repo-1.svg" width="49%" alt="Airlines_Delay_CaseStudy" /></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/HimanshuSingh-966/data-analytics-case-studies"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-2-light.svg" /><img src="./assets/sq-repo-2.svg" width="49%" alt="data-analytics-case-studies" /></picture></a>
-<a href="https://github.com/HimanshuSingh-966/git-auto-pro"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-3-light.svg" /><img src="./assets/sq-repo-3.svg" width="49%" alt="git-auto-pro" /></picture></a>
+<a href="https://github.com/HimanshuSingh-966/ARIS"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-2-light.svg" /><img src="./assets/sq-repo-2.svg" width="49%" alt="ARIS" /></picture></a>
+<a href="https://github.com/HimanshuSingh-966/data-analytics-case-studies"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-3-light.svg" /><img src="./assets/sq-repo-3.svg" width="49%" alt="data-analytics-case-studies" /></picture></a>
 </p>
 <p align="center">
 <a href="https://github.com/HimanshuSingh-966/diabetic-patient-readmission-analysis"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-4-light.svg" /><img src="./assets/sq-repo-4.svg" width="49%" alt="diabetic-patient-readmission-analysis" /></picture></a>
-<a href="https://github.com/HimanshuSingh-966/Airlines_Delay_CaseStudy"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-5-light.svg" /><img src="./assets/sq-repo-5.svg" width="49%" alt="Airlines_Delay_CaseStudy" /></picture></a>
+<a href="https://github.com/pytorch/ignite"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-5-light.svg" /><img src="./assets/sq-repo-5.svg" width="49%" alt="ignite" /></picture></a>
 </p>
 
 <p align="center">
